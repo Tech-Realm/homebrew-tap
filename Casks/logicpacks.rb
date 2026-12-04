@@ -1,6 +1,6 @@
 cask "logicpacks" do
-  version "2.0.3"
-  sha256 "0d3013d316c509e02e06b548c26725565ac933c394235a4885e2b009e8826d37"
+  version "2.0.4"
+  sha256 "61ab2dc40568c88057b2b41ef6e9645f1c200a76819c8ee81047fbc5594c1a5d"
 
   url "https://downloads.logicpacks.io/app/LogicPacks-#{version}.dmg"
   name "LogicPacks"

@@ -22,7 +22,7 @@ class Lpc < Formula
   def caveats
     <<~EOS
       lpc downloads its native parts (the workspace server and Creative Studio) on first run,
-      each checked against its SHA-256, into ~/.logicpacks/bin. To get them now: lpc doctor --fetch
+      each checked against its SHA-256, into ~/.logicpacks/bin. To get them now: lpc update
       Next: cd into your project and run: lpc .
     EOS
   end

@@ -3,8 +3,8 @@ class Lpc < Formula
 
   desc "Open any folder in a local AI workspace: code, Creative Studio, GPUs, deploys"
   homepage "https://logicpacks.io"
-  url "https://files.pythonhosted.org/packages/27/6d/bc0261e29229284a0706ffaf6993dc8cfc5640e06ae5c748610dd0a1fa89/logicpacks-1.1.1.1.tar.gz"
-  sha256 "86ccf879e102de3cf6a75864aff395da6aabffb68dc66683c24915308ea1bc5d"
+  url "https://files.pythonhosted.org/packages/17/59/8a58c1cf0ea7200238a3e496ba8038e35c495d8f87dd8ffdad7da397bd71/logicpacks-1.1.2.tar.gz"
+  sha256 "032770600f431092346cd28471e23cffc112ee9fbcce8a5006660b3ba7a3981d"
   license "Apache-2.0"
 
   depends_on "cryptography"
